@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local scratch / build artifacts
+*.zip
+*.log
+.netlify/
+
+# Per-user team builds — kept local, never tracked. Your own team output lands
+# here when you run the skill; the public skill repo ships only the live demo
+# links in README, not the source files.
+teams/
